@@ -1,6 +1,6 @@
 module github.com/nextdoor/veneer
 
-go 1.26.10
+go 1.26.11
 
 require (
 	github.com/awslabs/operatorpkg v0.0.0-20261030165915-63f6f735c934
@@ -12,11 +12,11 @@ require (
 	github.com/prometheus/common v0.74.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
-	k8s.io/api v0.37.2
-	k8s.io/apimachinery v0.37.2
-	k8s.io/client-go v0.37.2
+	k8s.io/api v0.37.3
+	k8s.io/apimachinery v0.37.3
+	k8s.io/client-go v0.37.3
 	sigs.k8s.io/controller-runtime v0.25.3
-	sigs.k8s.io/karpenter v1.15.1
+	sigs.k8s.io/karpenter v1.15.2
 )
 
 require (
