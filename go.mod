@@ -9,7 +9,7 @@ require (
 	github.com/onsi/ginkgo/v2 v2.39.1
 	github.com/onsi/gomega v1.47.1
 	github.com/prometheus/client_golang v1.25.0
-	github.com/prometheus/common v0.74.0
+	github.com/prometheus/common v0.75.0
 	github.com/spf13/viper v1.21.0
 	github.com/stretchr/testify v1.12.1
 	k8s.io/api v0.37.4
